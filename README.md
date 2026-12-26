@@ -27,7 +27,6 @@ L'étude combine les fondements théoriques de la prédiction conforme avec une 
 
 - `PredictionConforme.Rmd` : Code complet du projet.
 - `Rapport.pdf` : Rapport détaillant les aspects théoriques et expérimentaux.
-- `Images/` : Figures et graphiques produits durant l'étude.
 - `README.md`
 
 ---
@@ -85,7 +84,7 @@ Les résultats montrent que les deux méthodes atteignent le niveau de couvertur
 
 ## 📈 Visualisations
 
-Le dépôt contient plusieurs graphiques permettant de visualiser :
+Le code produit plusieurs graphiques permettant de visualiser :
 
 - les diagnostics du modèle de régression ;
 - les intervalles de prédiction SCP ;
